@@ -1,0 +1,9 @@
+data/
+cache/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+results/*.log
+results/*.jsonl
+submission/*.csv

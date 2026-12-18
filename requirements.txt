@@ -1,0 +1,14 @@
+numpy==2.5.5
+scipy==1.18.1
+pillow==13.0.0
+pyarrow==26.0.1
+pandas==3.1.2
+scikit-learn==1.10.0
+scikit-image==0.26.0
+joblib==1.6.0
+lightgbm==4.7.0
+xgboost==3.4.1
+jarvis-tools==2026.6.12
+spglib==2.8.0
+pymatgen==2026.10.24
+pymatgen-core==2026.12.15
